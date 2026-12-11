@@ -10,9 +10,7 @@ Application Windows de contrôle final pour un atelier d'usinage. L'opérateur s
 
 *La vraie fenêtre de l'application, rendue par son mode `--capture` sur les données de démonstration.*
 
-## Le brief
-
-> Ce projet est un cas d'étude. Le sous-traitant et ses pièces sont fictifs ; le brief sert à justifier les choix techniques.
+## Le besoin
 
 Un sous-traitant en mécanique usine des axes de pompe. Au contrôle final, l'opérateur mesure trois cotes au pied à coulisse et au micromètre, puis recopie les valeurs sur une feuille. Les erreurs de recopie sont fréquentes. Une pièce mauvaise finit parfois dans le bac des bonnes. Et personne ne voit l'outil s'user avant le premier rebut.
 
